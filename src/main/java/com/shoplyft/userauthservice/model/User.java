@@ -46,7 +46,6 @@ public class User {
         @Column(unique = true)
         private String token;
 
-
         private Instant expiryDate;
     }
 

@@ -13,4 +13,7 @@ public class AuthResponse {
     private String token;
     @Schema(description = "Username of the authenticated user", example = "john_doe")
     private String username;
+
+    @Schema(description = "Refresh token")
+    private String refreshToken;
 }
